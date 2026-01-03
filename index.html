@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="title">Responsive Image Gallery</h1>
+
+    <!-- Filter Buttons -->
+    <div class="filters">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="nature">Nature</button>
+        <button class="filter-btn" data-category="architecture">Architecture</button>
+        <button class="filter-btn" data-category="animals">Animals</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="gallery">
+        <img src="https://picsum.photos/id/1015/400" class="thumbnail" data-category="nature">
+        <img src="https://picsum.photos/id/1024/400" class="thumbnail" data-category="animals">
+        <img src="https://picsum.photos/id/1035/400" class="thumbnail" data-category="architecture">
+        <img src="https://picsum.photos/id/1040/400" class="thumbnail" data-category="nature">
+        <img src="https://picsum.photos/id/1050/400" class="thumbnail" data-category="animals">
+        <img src="https://picsum.photos/id/1069/400" class="thumbnail" data-category="architecture">
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span id="close">&times;</span>
+        <img id="lightbox-img">
+        <button id="prev" class="nav-btn">&#10094;</button>
+        <button id="next" class="nav-btn">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
